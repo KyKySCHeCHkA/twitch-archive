@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T23:50:30.121006+00:00",
-  "games": [],
+  "updated_at": "2026-11-30T07:13:00.533693+00:00",
+  "games": [
+    "Другое"
+  ],
   "tags": [],
-  "vods": []
+  "vods": [
+    {
+      "id": "2944997950",
+      "title": "＼(٥⁀▽⁀ )／- !команды",
+      "date": "2026-11-30",
+      "datetime": "2026-11-30T04:00:14+00:00",
+      "duration": "3h12m46s",
+      "game_id": "",
+      "game": "Другое",
+      "tags": [],
+      "views": 1,
+      "thumbnail": "https://vod-secure.twitch.tv/_404/404_processing_640x360.png",
+      "url": "https://www.twitch.tv/videos/2944997950"
+    }
+  ]
 }
