@@ -1,10 +1,23 @@
 {
-  "updated_at": "2026-12-10T23:52:29.654607+00:00",
+  "updated_at": "2026-12-11T14:20:03.940612+00:00",
   "games": [
     "Другое"
   ],
   "tags": [],
   "vods": [
+    {
+      "id": "2955527381",
+      "title": "＼(٥⁀▽⁀ )／Хэппи Бездей! - !команды",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T10:59:59+00:00",
+      "duration": "3h20m4s",
+      "game_id": "",
+      "game": "Другое",
+      "tags": [],
+      "views": 7,
+      "thumbnail": "https://vod-secure.twitch.tv/_404/404_processing_640x360.png",
+      "url": "https://www.twitch.tv/videos/2955527381"
+    },
     {
       "id": "2954454406",
       "title": "＼(٥⁀▽⁀ )／- !команды",
@@ -14,7 +27,7 @@
       "game_id": "",
       "game": "Другое",
       "tags": [],
-      "views": 606,
+      "views": 615,
       "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/828f3aabd51930943d3f_kykyschechka_317412494805_1796875318//thumb/thumb0-640x360.jpg",
       "url": "https://www.twitch.tv/videos/2954454406"
     },
@@ -40,7 +53,7 @@
       "game_id": "",
       "game": "Другое",
       "tags": [],
-      "views": 483,
+      "views": 484,
       "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/86b1ea9e3193346c0a34_kykyschechka_317399885909_1796702413//thumb/thumb0-640x360.jpg",
       "url": "https://www.twitch.tv/videos/2952618302"
     },
