@@ -1,10 +1,23 @@
 {
-  "updated_at": "2026-12-15T16:32:36.189693+00:00",
+  "updated_at": "2026-12-16T07:54:52.191355+00:00",
   "games": [
     "Другое"
   ],
   "tags": [],
   "vods": [
+    {
+      "id": "2960111690",
+      "title": "＼(٥⁀▽⁀ )／ - !команды",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T04:36:35+00:00",
+      "duration": "3h18m17s",
+      "game_id": "",
+      "game": "Другое",
+      "tags": [],
+      "views": 1,
+      "thumbnail": "https://vod-secure.twitch.tv/_404/404_processing_640x360.png",
+      "url": "https://www.twitch.tv/videos/2960111690"
+    },
     {
       "id": "2959205410",
       "title": "＼(٥⁀▽⁀ )／ - !команды",
@@ -14,7 +27,7 @@
       "game_id": "",
       "game": "Другое",
       "tags": [],
-      "views": 569,
+      "views": 573,
       "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/c6047e7ee2a12a3466e4_kykyschechka_317484272982_1797308354//thumb/thumb0-640x360.jpg",
       "url": "https://www.twitch.tv/videos/2959205410"
     },
@@ -40,7 +53,7 @@
       "game_id": "",
       "game": "Другое",
       "tags": [],
-      "views": 616,
+      "views": 617,
       "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/828f3aabd51930943d3f_kykyschechka_317412494805_1796875318//thumb/thumb0-640x360.jpg",
       "url": "https://www.twitch.tv/videos/2954454406"
     },
@@ -118,22 +131,9 @@
       "game_id": "",
       "game": "Другое",
       "tags": [],
-      "views": 673,
+      "views": 674,
       "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/c86d1b75e6ce588c607c_kykyschechka_317393669974_1796184010//thumb/thumb0-640x360.jpg",
       "url": "https://www.twitch.tv/videos/2946819167"
-    },
-    {
-      "id": "2945908239",
-      "title": "＼(٥⁀▽⁀ )／- !команды",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T04:18:03+00:00",
-      "duration": "6h15m40s",
-      "game_id": "",
-      "game": "Другое",
-      "tags": [],
-      "views": 641,
-      "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/c6edb7ee72369473d873_kykyschechka_317443480276_1796098675//thumb/thumb0-640x360.jpg",
-      "url": "https://www.twitch.tv/videos/2945908239"
     }
   ]
 }
