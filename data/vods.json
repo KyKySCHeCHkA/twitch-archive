@@ -1,10 +1,23 @@
 {
-  "updated_at": "2026-12-24T00:02:18.088325+00:00",
+  "updated_at": "2026-12-24T07:11:15.466500+00:00",
   "games": [
     "Другое"
   ],
   "tags": [],
   "vods": [
+    {
+      "id": "2967402796",
+      "title": "＼(٥⁀▽⁀ )／ - !команды",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T04:02:54+00:00",
+      "duration": "3h8m21s",
+      "game_id": "",
+      "game": "Другое",
+      "tags": [],
+      "views": 2,
+      "thumbnail": "https://vod-secure.twitch.tv/_404/404_processing_640x360.png",
+      "url": "https://www.twitch.tv/videos/2967402796"
+    },
     {
       "id": "2966483936",
       "title": "＼(٥⁀▽⁀ )／ - !команды",
@@ -14,7 +27,7 @@
       "game_id": "",
       "game": "Другое",
       "tags": [],
-      "views": 852,
+      "views": 854,
       "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/8b1ef56ff1b385360b6b_kykyschechka_317598531412_1797998428//thumb/thumb0-640x360.jpg",
       "url": "https://www.twitch.tv/videos/2966483936"
     },
@@ -105,7 +118,7 @@
       "game_id": "",
       "game": "Другое",
       "tags": [],
-      "views": 437,
+      "views": 438,
       "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/565e374d820944c79db1_kykyschechka_317421303381_1796986790//thumb/thumb0-640x360.jpg",
       "url": "https://www.twitch.tv/videos/2955527381"
     },
@@ -121,19 +134,6 @@
       "views": 618,
       "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/828f3aabd51930943d3f_kykyschechka_317412494805_1796875318//thumb/thumb0-640x360.jpg",
       "url": "https://www.twitch.tv/videos/2954454406"
-    },
-    {
-      "id": "2953535107",
-      "title": "＼(٥⁀▽⁀ )／- !команды",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T04:00:26+00:00",
-      "duration": "6h20m20s",
-      "game_id": "",
-      "game": "Другое",
-      "tags": [],
-      "views": 527,
-      "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/c4a54a5a22c5eafb8dc8_kykyschechka_317442890198_1796788817//thumb/thumb0-640x360.jpg",
-      "url": "https://www.twitch.tv/videos/2953535107"
     }
   ]
 }
