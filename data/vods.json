@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:55:58.299644+00:00",
+  "updated_at": "2026-12-31T07:48:34.374153+00:00",
   "games": [
     "Другое"
   ],
@@ -14,7 +14,7 @@
       "game_id": "",
       "game": "Другое",
       "tags": [],
-      "views": 1006,
+      "views": 1008,
       "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/0bbecd273e087c933587_kykyschechka_317513480021_1798084966//thumb/thumb0-640x360.jpg",
       "url": "https://www.twitch.tv/videos/2967402796"
     },
@@ -82,19 +82,6 @@
       "views": 559,
       "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/784fddb9c98e7197079c_kykyschechka_317554394708_1797481434//thumb/thumb0-640x360.jpg",
       "url": "https://www.twitch.tv/videos/2960991199"
-    },
-    {
-      "id": "2960111690",
-      "title": "＼(٥⁀▽⁀ )／ - !команды",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T04:36:35+00:00",
-      "duration": "6h30m30s",
-      "game_id": "",
-      "game": "Другое",
-      "tags": [],
-      "views": 583,
-      "thumbnail": "https://static-cdn.jtvnw.net/cf_vods/dgeft87wbj63p/5f4a59908655b6059bc3_kykyschechka_317455801045_1797395786//thumb/thumb0-640x360.jpg",
-      "url": "https://www.twitch.tv/videos/2960111690"
     }
   ]
 }
